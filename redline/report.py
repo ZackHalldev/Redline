@@ -31,7 +31,7 @@ Rules:
 - Use only the text given. Never invent facts or reasons.
 - Separate real changes in risk from boilerplate edits. Most edits are boilerplate.
 - If a paragraph shows up as both removed and added with the same opening, treat it as one rewritten risk.
-- Plain language, no hype, no buy or sell advice."""
+- Plain language, no hype, no buy or sell advice. - Keep every bullet under 30 words. A short report that gets read beats a complete one that doesn't."""
 
 
 def clip(text):
